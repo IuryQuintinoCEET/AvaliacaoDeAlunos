@@ -1,0 +1,14 @@
+C:\C#_IURY\AvaliacaoDeAlunos\bin\Debug\net8.0\AvaliacaoDeAlunos.exe
+C:\C#_IURY\AvaliacaoDeAlunos\bin\Debug\net8.0\AvaliacaoDeAlunos.deps.json
+C:\C#_IURY\AvaliacaoDeAlunos\bin\Debug\net8.0\AvaliacaoDeAlunos.runtimeconfig.json
+C:\C#_IURY\AvaliacaoDeAlunos\bin\Debug\net8.0\AvaliacaoDeAlunos.dll
+C:\C#_IURY\AvaliacaoDeAlunos\bin\Debug\net8.0\AvaliacaoDeAlunos.pdb
+C:\C#_IURY\AvaliacaoDeAlunos\obj\Debug\net8.0\AvaliacaoDeAlunos.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#_IURY\AvaliacaoDeAlunos\obj\Debug\net8.0\AvaliacaoDeAlunos.AssemblyInfoInputs.cache
+C:\C#_IURY\AvaliacaoDeAlunos\obj\Debug\net8.0\AvaliacaoDeAlunos.AssemblyInfo.cs
+C:\C#_IURY\AvaliacaoDeAlunos\obj\Debug\net8.0\AvaliacaoDeAlunos.csproj.CoreCompileInputs.cache
+C:\C#_IURY\AvaliacaoDeAlunos\obj\Debug\net8.0\AvaliacaoDeAlunos.dll
+C:\C#_IURY\AvaliacaoDeAlunos\obj\Debug\net8.0\refint\AvaliacaoDeAlunos.dll
+C:\C#_IURY\AvaliacaoDeAlunos\obj\Debug\net8.0\AvaliacaoDeAlunos.pdb
+C:\C#_IURY\AvaliacaoDeAlunos\obj\Debug\net8.0\AvaliacaoDeAlunos.genruntimeconfig.cache
+C:\C#_IURY\AvaliacaoDeAlunos\obj\Debug\net8.0\ref\AvaliacaoDeAlunos.dll
